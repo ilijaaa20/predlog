@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="sr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Pet Vet Arčijev Svet · Grooming uz doktora veterine</title>
+<meta name="description" content="Grooming pasa i mačaka na Novom Beogradu, uz doktora veterinarske medicine specijalistu.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#6e1f2b;--wine2:#541620;--cream:#f7f0e6;--paper:#fffaf3;--ink:#2a1a1c;--mute:#7d6a66}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65;overflow-x:hidden}
+a{color:inherit}
+.demo{background:var(--wine2);color:#f3dfe2;font-size:12.5px;text-align:center;padding:7px 12px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Fraunces,serif;font-weight:600;letter-spacing:-.01em}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.brand{display:flex;gap:12px;align-items:center;font-family:Fraunces;font-size:20px}
+.brand img{width:54px;height:54px;border-radius:50%}
+.btn{display:inline-block;padding:14px 24px;border-radius:999px;background:var(--wine);color:#fff;text-decoration:none;font-weight:600;transition:background .2s}
+.btn:hover{background:var(--wine2)}
+.btn.line{background:transparent;color:var(--wine);box-shadow:inset 0 0 0 1.5px var(--wine)}
+
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:30px 0 80px}
+.hero .k{display:inline-block;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--wine);border-bottom:1px solid var(--wine);padding-bottom:4px;margin-bottom:22px}
+.hero h1{font-size:clamp(42px,6.4vw,76px);line-height:1.02}
+.hero h1 i{font-weight:400;color:var(--wine)}
+.hero p{font-size:18.5px;color:var(--mute);margin:20px 0 28px;max-width:38ch}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap}
+.frame{position:relative}
+.frame .main{border-radius:220px 220px 24px 24px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 30px 60px rgba(110,31,43,.18)}
+.frame .main img{width:100%;height:110%;object-fit:cover}
+.frame .seal{position:absolute;left:-26px;bottom:40px;width:132px;height:132px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;text-align:center;font-family:Fraunces;font-size:15px;line-height:1.2;padding:16px;box-shadow:0 14px 30px rgba(84,22,32,.35)}
+
+.doc{background:var(--wine);color:var(--cream);padding:90px 0}
+.doc .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}
+.doc img{width:100%;border-radius:24px;aspect-ratio:3/2;object-fit:cover}
+.doc h2{font-size:clamp(32px,4.6vw,50px);line-height:1.08}
+.doc p{color:#ecd8db;margin-top:16px;font-size:17.5px}
+.doc ul{list-style:none;margin-top:22px;display:grid;gap:10px}
+.doc li::before{content:"✓";display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--cream);color:var(--wine);font-size:13px;margin-right:10px}
+
+section{padding:90px 0}
+.eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--wine);margin-bottom:10px}
+h2.t{font-size:clamp(32px,5vw,54px);line-height:1.05;margin-bottom:34px}
+.prices{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.pc{background:var(--cream);border-radius:24px;padding:30px}
+.pc h3{font-size:28px;margin-bottom:12px}
+.row{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid rgba(110,31,43,.15)}
+.row:last-child{border:0}
+.row b{font-family:Fraunces;font-weight:600;color:var(--wine);white-space:nowrap}
+
+.mason{columns:3 240px;column-gap:16px}
+.mason figure{break-inside:avoid;margin-bottom:16px;border-radius:20px;overflow:hidden}
+.mason img{width:100%;display:block;transition:transform .6s}
+.mason figure:hover img{transform:scale(1.04)}
+.fine{font-size:13px;color:var(--mute);margin-top:10px}
+
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.visit .card{background:var(--cream);border-radius:24px;padding:32px}
+.visit .card p{margin:6px 0}
+iframe{width:100%;height:100%;min-height:320px;border:0;border-radius:24px}
+footer{padding:20px 0 80px}
+.offer{border:1.5px solid var(--wine);border-radius:24px;padding:26px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.offer b{font-family:Fraunces;font-size:24px;color:var(--wine)}
+@media(max-width:860px){
+  .hero,.doc .wrap,.prices,.visit{grid-template-columns:1fr}
+  .frame .seal{left:auto;right:10px;bottom:-20px;width:110px;height:110px;font-size:13px}
+  section,.doc{padding:64px 0}
+  nav .btn{display:none}
+}
+</style></head><body>
+<div class="demo">Demo predlog – nije zvanični sajt Pet Vet Arčijev Svet · izradio Munjevito Napravi</div>
+<div class="wrap">
+  <nav><span class="brand"><img src="img/01.jpg" alt="Logo Pet Vet Arčijev Svet">Arčijev Svet</span><a class="btn" href="tel:+381616503544">061 650 3544</a></nav>
+  <header class="hero">
+    <div>
+      <span class="k a-up">Grooming · Novi Beograd</span>
+      <h1 class="a-up">Lepota i nega,<br><i>pod okom doktora veterine.</i></h1>
+      <p class="a-up">Kupanje i šišanje pasa i mačaka u Arčijevom Svetu, uz doktora veterinarske medicine specijalistu. Cene su jasne i unapred poznate.</p>
+      <div class="cta a-up"><a class="btn" href="tel:+381616503544">Zakaži termin</a><a class="btn line" href="#cene">Pogledaj cene</a></div>
+    </div>
+    <div class="frame a-up">
+      <div class="main"><img src="img/07.jpg" alt="Samojed posle tretmana u Arčijevom Svetu" data-par></div>
+      <div class="seal">Od 2020.<br>uz vašeg ljubimca</div>
+    </div>
+  </header>
+</div>
+
+<div class="doc"><div class="wrap">
+  <img class="a-up" src="img/04.jpg" alt="Grooming maltezera u salonu">
+  <div>
+    <p class="eyebrow" style="color:#f3cbd1">Zašto mi</p>
+    <h2 class="a-up">Grooming nije samo lepo šišanje.</h2>
+    <p class="a-up">Kod nas je uz vašeg ljubimca doktor veterinarske medicine specijalista, od kupanja do poslednjeg reza makazama.</p>
+    <ul class="a-up"><li>Doktor veterinarske medicine specijalista</li><li>Psi i mačke svih veličina</li><li>Cenovnik javno dostupan, bez skrivenih troškova</li></ul>
+  </div>
+</div></div>
+
+<section id="cene"><div class="wrap">
+  <p class="eyebrow">Cenovnik</p>
+  <h2 class="t a-up">Jasne cene, po veličini ljubimca</h2>
+  <div class="prices">
+    <div class="pc a-up"><h3>Kupanje</h3>
+      <div class="row"><span>Mali pas</span><b>1.000 din</b></div>
+      <div class="row"><span>Srednji pas</span><b>1.200 – 1.500 din</b></div>
+      <div class="row"><span>Veliki pas</span><b>1.800 – 2.400 din</b></div>
+    </div>
+    <div class="pc a-up"><h3>Šišanje</h3>
+      <div class="row"><span>Mali pas</span><b>2.500 din</b></div>
+      <div class="row"><span>Mačka, šišanje sa kupanjem</span><b>4.000 din</b></div>
+      <div class="row"><span>Ostale usluge</span><b>na upit</b></div>
+    </div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <p class="eyebrow">Pre i posle</p>
+  <h2 class="t a-up">Naši klijenti</h2>
+  <div class="mason">
+    <figure class="a-up"><img src="img/09.jpg" alt="Čau čau" loading="lazy"></figure>
+    <figure class="a-up"><img src="img/03.jpg" alt="Bernski planinski pas" loading="lazy"></figure>
+    <figure class="a-up"><img src="img/02.jpg" alt="Samojed u šetnji" loading="lazy"></figure>
+    <figure class="a-up"><img src="img/08.jpg" alt="Rotvajler" loading="lazy"></figure>
+    <figure class="a-up"><img src="img/06.jpg" alt="Samojed na travi" loading="lazy"></figure>
+  </div>
+  <p class="fine">Fotografije su preuzete sa vašeg Instagram profila samo za ovaj predlog.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap visit">
+  <div class="card a-up"><p class="eyebrow">Posetite nas</p><h2 style="font-size:34px;margin-bottom:12px">Bulevar Zorana Đinđića 45v</h2><p>Novi Beograd</p><p><a href="tel:+381616503544">061 650 3544</a></p><p><a href="https://instagram.com/petvetarcijevsvet" target="_blank" rel="noopener">@petvetarcijevsvet</a></p><p style="margin-top:18px"><a class="btn" href="tel:+381616503544">Pozovi i zakaži</a></p></div>
+  <iframe class="a-up" title="Mapa" loading="lazy" src="https://maps.google.com/maps?q=Bulevar%20Zorana%20%C4%90in%C4%91i%C4%87a%2045v%2C%20Beograd&output=embed"></iframe>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="offer"><div><b>Ovaj sajt može biti vaš za 70 €</b><br>Izmene po vašoj želji. Bez avansa: plaćate tek kad vam se svidi.</div><a class="btn" href="https://instagram.com/munjevitonapravi" target="_blank" rel="noopener">Javi se @munjevitonapravi</a></div>
+  <p class="fine">Demo predlog. Podaci su sa vašeg Instagrama i navidiku profila; proverite ih pre objave.</p>
+</div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+(function(){
+  if(!window.gsap || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis){var l=new Lenis({lerp:.1});l.on('scroll',ScrollTrigger.update);gsap.ticker.add(function(t){l.raf(t*1000)});gsap.ticker.lagSmoothing(0);}
+  gsap.from('.hero .a-up',{y:34,opacity:0,duration:1,stagger:.12,ease:'power3.out'});
+  gsap.from('.seal',{scale:0,rotation:-40,duration:.9,delay:.6,ease:'back.out(1.7)'});
+  gsap.to('[data-par]',{yPercent:-9,ease:'none',scrollTrigger:{trigger:'.frame',start:'top bottom',end:'bottom top',scrub:true}});
+  gsap.utils.toArray('.doc .a-up, section .a-up').forEach(function(el){gsap.from(el,{y:34,opacity:0,duration:.8,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 88%'}});});
+})();
+</script>
+</body></html>
