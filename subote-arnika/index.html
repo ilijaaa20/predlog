@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="sr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Slobodne subote 2027 · Cvećara Arnika (predlog)</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f8eef4;--ink:#2f1526;--rose:#a32a70;--soft:#efd9e6;--mute:#74566a;--card:#ffffff;--field:#ffffff;--line:#cbbdb8;--on:#fff}
+*{box-sizing:border-box;margin:0}html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:17px/1.5 'Instrument Sans',sans-serif;overflow-x:clip}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.note{background:var(--ink);color:var(--bg);font-size:14px;text-align:center;padding:9px 16px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,48px)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0}
+.brand{display:flex;align-items:center;gap:12px;font-weight:600}.brand img{width:52px;height:52px;border-radius:50%}
+.who{display:flex;background:var(--soft);border-radius:999px;padding:4px}.who button{border:0;background:none;border-radius:999px;padding:9px 16px;font-size:15px;min-height:44px}.who [aria-pressed=true]{background:var(--card);font-weight:600}
+.grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start;padding-bottom:90px}
+h1{font:800 clamp(42px,6.6vw,92px)/.95 'Bricolage Grotesque',sans-serif;letter-spacing:-.035em;margin:22px 0 16px;text-wrap:balance}
+.lead{max-width:44ch;color:var(--mute);font-size:19px;margin-bottom:12px}.count{font-weight:600;margin-bottom:26px}.count b{color:var(--rose)}
+.m{display:grid;grid-template-columns:92px 1fr;align-items:center;border-top:1px solid var(--soft);padding:4px 0}
+.m h2{font:500 16px 'Instrument Sans'}.days{display:grid;grid-template-columns:repeat(5,1fr)}
+.d{border:0;background:none;min-height:58px;font:600 clamp(25px,3.1vw,38px)/1 'Bricolage Grotesque';letter-spacing:-.02em;border-radius:14px;transition:background .2s,color .2s;font-variant-numeric:tabular-nums}
+.d:hover{background:var(--soft)}.d.z{color:#b7a6a4;text-decoration:line-through;text-decoration-thickness:2px;font-weight:400}body:not(.own) .d.z{cursor:not-allowed}body:not(.own) .d.z:hover{background:none}
+.d.on{background:var(--rose);color:var(--on)}
+.other{margin-top:20px;color:var(--mute)}.other input{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:9px 12px;margin-left:8px;min-height:44px}
+aside{position:sticky;top:20px}.ph{aspect-ratio:4/3.5;border-radius:22px;overflow:hidden;background:var(--soft)}.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.box{background:var(--card);border-radius:22px;padding:clamp(20px,2.4vw,30px);margin-top:14px}
+.box h3{font:800 clamp(26px,2.6vw,36px)/1.05 'Bricolage Grotesque';letter-spacing:-.02em;margin-bottom:6px}.box p{color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.chips button{border:1px solid var(--line);background:none;border-radius:999px;padding:9px 16px;min-height:44px}.chips [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+label{display:block;font-weight:500;margin:10px 0 6px}.box input{width:100%;border:1px solid var(--line);border-radius:12px;background:var(--field);padding:12px 14px}
+.go{width:100%;margin-top:16px;border:0;background:var(--rose);color:var(--on);font-weight:600;border-radius:14px;padding:16px;font-size:18px}.go:hover{filter:brightness(.9)}
+.msg{background:var(--soft);border-radius:18px 18px 4px 18px;padding:16px 18px;margin-top:14px;color:var(--ink)!important}
+[hidden]{display:none!important}
+.phone{display:inline-block;margin-top:12px;color:var(--rose);font-weight:600}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr);gap:22px}aside{position:static}.m{grid-template-columns:84px 1fr}.m h2{font-size:15px}.d{min-height:52px}.top{flex-wrap:wrap}.ph{aspect-ratio:16/10}}
+</style></head><body>
+<div class="note">Predlog za Cvećara Arnika, nije zvanična stranica. Svi datumi su prikazani kao slobodni.</div>
+<div class="wrap"><div class="top"><div class="brand"><img src="01.jpg" alt=""><span>Cvećara Arnika</span></div>
+<div class="who" role="group" aria-label="Ko gleda stranicu"><button data-w="k" aria-pressed="true">Vidi kupac</button><button data-w="v" aria-pressed="false">Za vlasnika</button></div></div>
+<div class="grid"><main><h1 id="h">Slobodne subote 2027.</h1><p class="lead" id="l">Izaberite datum svoje proslave. Kad se datum zauzme, biće precrtan.</p><p class="count" id="c" aria-live="polite"></p><div id="cal"></div>
+<p class="other" id="o"><label style="display:inline;font-weight:400">Slavite drugim danom?<input type="date" id="od" min="2027-01-01" max="2027-12-31"></label></p></main>
+<aside><div class="ph"><img id="ph" src="05.jpg" alt="Rad: Cvećara Arnika"></div>
+<div class="box" id="box"><div id="s0"><h3>Koji je vaš datum?</h3><p>Dodirnite slobodnu subotu i pošaljite upit za manje od minuta.</p></div>
+<div id="s1" hidden><h3 id="dt"></h3><p>Slobodno je. Šta slavite?</p><div class="chips" id="ch"><button aria-pressed="true">Venčanje</button><button aria-pressed="false">18. rođendan</button><button aria-pressed="false">Rođendan</button><button aria-pressed="false">Druga proslava</button></div>
+<label for="ms">Mesto ili sala</label><input id="ms" placeholder="npr. Novi Sad" autocomplete="off"><button class="go" id="go">Pošalji upit</button></div>
+<div id="s2" hidden><h3>Ovo stiže firmi</h3><p class="msg" id="mt"></p><p style="margin-top:14px">Na pravoj stranici tekst se kopira i otvara se razgovor sa firmom. Kupac ga samo nalepi i pošalje.</p><button class="go" id="again">Izaberi drugi datum</button></div>
+<div id="s3" hidden><h3>Datume vodimo mi</h3><p>Pošaljete nam poruku sa datumom, a mi ga označimo kao zauzet. Dodirnite neku subotu da vidite kako to izgleda kupcu. Ovde se ništa ne čuva.</p></div></div></aside></div><div style="border-top:1px solid var(--soft);padding:26px 0 4px"><p style="font:800 26px/1.15 'Bricolage Grotesque',sans-serif;margin-bottom:8px">Ova stranica može biti vaša za 70 €</p><p style="color:var(--mute);max-width:62ch">Plaćate jednom, tek kad vam se dopadne. Izmene datuma, slika i tekstova su 10 € mesečno. Domen i hosting se plaćaju posebno, okvirno 20–50 € godišnje.</p></div><p style="padding:14px 0 40px;color:var(--mute);font-size:15px">Predlog je izradio Munjevito Napravi. Slike su sa javnog Instagram profila firme i koriste se samo za ovaj predlog. <a href="https://www.instagram.com/munjevitonapravi/" style="color:var(--rose);font-weight:600">@munjevitonapravi</a></p></div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script><script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script><script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+const P=["05.jpg","04.jpg","02.jpg","07.jpg"],M=['januar','februar','mart','april','maj','jun','jul','avgust','septembar','oktobar','novembar','decembar'],G=['januara','februara','marta','aprila','maja','juna','jula','avgusta','septembra','oktobra','novembra','decembra'],DN=['nedelja','ponedeljak','utorak','sreda','četvrtak','petak','subota'];
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion: reduce)').matches||!window.gsap;
+let busy=new Set(),own=false,sel=null,kind='Venčanje';
+const total=[];
+for(let m=0;m<12;m++){const r=document.createElement('div');r.className='m';r.innerHTML=`<h2>${M[m]}</h2><div class="days"></div>`;const n=new Date(2027,m+1,0).getDate();for(let d=1;d<=n;d++)if(new Date(2027,m,d).getDay()===6){const b=document.createElement('button');b.className='d';b.textContent=d;b.dataset.k=m+'-'+d;b.onclick=()=>tap(b);r.lastChild.append(b);total.push(b)}$('cal').append(r)}
+function draw(){let f=0;total.forEach(b=>{const z=busy.has(b.dataset.k);if(!z)f++;b.classList.toggle('z',z);b.classList.toggle('on',!own&&sel===b.dataset.k);const[m,d]=b.dataset.k.split('-');b.setAttribute('aria-label',`${d}. ${G[m]}, ${z?'zauzeto':'slobodno'}`);b.setAttribute('aria-disabled',z&&!own)});$('c').innerHTML=`<b>${f}</b> od ${total.length} subota je slobodno`}
+function show(n){['s0','s1','s2','s3'].forEach((s,i)=>$(s).hidden=i!==n);if(!calm)gsap.from($('s'+n).children,{y:14,opacity:0,duration:.4,stagger:.05,ease:'power2.out',clearProps:'all'})}
+function pick(m,d){const dt=new Date(2027,m,d);$('dt').textContent=`${DN[dt.getDay()]}, ${d}. ${G[m]}`.replace(/^./,x=>x.toUpperCase());$('ph').src=P[(+m+ +d)%P.length];if(!calm)gsap.fromTo($('ph'),{scale:1.06},{scale:1,duration:.7,ease:'power2.out'});show(1);if(innerWidth<=860)$('box').scrollIntoView({behavior:calm?'auto':'smooth',block:'center'})}
+function tap(b){const k=b.dataset.k;if(own){busy.has(k)?busy.delete(k):busy.add(k);if(sel===k)sel=null;draw();if(!calm)gsap.fromTo(b,{scale:.85},{scale:1,duration:.35,ease:'back.out(2)'});return}if(busy.has(k)){if(!calm)gsap.fromTo(b,{x:-5},{x:0,duration:.35,ease:'elastic.out(1,.3)'});return}sel=k;$('od').value='';draw();pick(...k.split('-'))}
+$('od').onchange=e=>{if(!e.target.value)return;const[y,m,d]=e.target.value.split('-').map(Number);if(y!==2027)return;const k=(m-1)+'-'+d;if(busy.has(k)){e.target.value='';return}sel=k;draw();pick(m-1,d)};
+$('ch').onclick=e=>{const b=e.target.closest('button');if(!b)return;[...$('ch').children].forEach(x=>x.setAttribute('aria-pressed',x===b));kind=b.textContent};
+$('go').onclick=()=>{const p=$('ms').value.trim(),[m,d]=sel.split('-');$('mt').textContent=`Zdravo! Zanima me dekoracija za ${d}. ${G[m]} 2027. Povod: ${kind}. ${p?'Mesto: '+p+'. ':''}Vidim da vam je datum slobodan. Koja je okvirna cena?`;show(2)};
+$('again').onclick=()=>{sel=null;draw();show(0)};
+document.querySelectorAll('.who button').forEach(b=>b.onclick=()=>{own=b.dataset.w==='v';document.body.classList.toggle('own',own);document.querySelectorAll('.who button').forEach(x=>x.setAttribute('aria-pressed',x===b));sel=null;$('l').textContent=own?'Dogovorili ste proslavu? Javite nam datum i mi ga precrtamo.':'Izaberite datum svoje proslave. Kad se datum zauzme, biće precrtan.';$('o').hidden=own;draw();show(own?3:0)});
+draw();
+if(!calm){gsap.registerPlugin(ScrollTrigger);if(window.Lenis){const l=new Lenis({lerp:.12});l.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>l.raf(t*1000));gsap.ticker.lagSmoothing(0)}gsap.from('.m',{y:18,opacity:0,duration:.5,stagger:.04,ease:'power2.out',clearProps:'all'})}
+</script></body></html>
